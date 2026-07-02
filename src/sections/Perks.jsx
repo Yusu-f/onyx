@@ -87,7 +87,7 @@ export default function Perks() {
   return (
     <section id="privileges" className="relative bg-ink py-28 md:py-40">
       <div className="absolute inset-0 z-0">
-        <img src="/media/bg-geo.jpg" alt="" className="h-full w-full object-cover opacity-30" />
+        <img src={`${import.meta.env.BASE_URL}media/bg-geo.jpg`} alt="" className="h-full w-full object-cover opacity-30" />
         <div
           className="absolute inset-0"
           style={{

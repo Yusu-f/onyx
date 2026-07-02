@@ -1,21 +1,23 @@
 import { useEffect, useRef } from 'react'
 import CardScene from '../three/CardScene.js'
 
+const base = import.meta.env.BASE_URL
+
 const URLS = {
   fronts: {
-    onyx: '/media/cards/onyx-front.jpg',
-    sterling: '/media/cards/sterling-front.jpg',
-    aurum: '/media/cards/aurum-front.jpg',
-    cobalt: '/media/cards/cobalt-front.jpg',
+    onyx: `${base}media/cards/onyx-front.jpg`,
+    sterling: `${base}media/cards/sterling-front.jpg`,
+    aurum: `${base}media/cards/aurum-front.jpg`,
+    cobalt: `${base}media/cards/cobalt-front.jpg`,
   },
   backs: {
-    onyx: '/media/cards/onyx-back.jpg',
-    sterling: '/media/cards/sterling-back.jpg',
-    aurum: '/media/cards/aurum-back.jpg',
-    cobalt: '/media/cards/cobalt-back.jpg',
+    onyx: `${base}media/cards/onyx-back.jpg`,
+    sterling: `${base}media/cards/sterling-back.jpg`,
+    aurum: `${base}media/cards/aurum-back.jpg`,
+    cobalt: `${base}media/cards/cobalt-back.jpg`,
   },
-  streaks: '/media/streaks-soft.jpg',
-  bokeh: '/media/bokeh-soft.jpg',
+  streaks: `${base}media/streaks-soft.jpg`,
+  bokeh: `${base}media/bokeh-soft.jpg`,
 }
 
 export default function CardCanvas() {

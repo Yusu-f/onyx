@@ -30,12 +30,12 @@ export default function Hero() {
       {/* backdrop under the 3D canvas */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/media/bg-grad.jpg"
+          src={`${import.meta.env.BASE_URL}media/bg-grad.jpg`}
           alt=""
           className="h-full w-full object-cover opacity-80"
         />
         <img
-          src="/media/flecks.jpg"
+          src={`${import.meta.env.BASE_URL}media/flecks.jpg`}
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-35 mix-blend-screen"
         />

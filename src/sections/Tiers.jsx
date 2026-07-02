@@ -70,7 +70,7 @@ export default function Tiers() {
           }}
         />
         <img
-          src="/media/bg-grad.jpg"
+          src={`${import.meta.env.BASE_URL}media/bg-grad.jpg`}
           alt=""
           className="absolute inset-0 z-0 h-full w-full object-cover opacity-45"
         />

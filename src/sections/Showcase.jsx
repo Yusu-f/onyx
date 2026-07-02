@@ -62,7 +62,7 @@ export default function Showcase() {
       <div className="sticky top-0 h-screen overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/media/bg-geo.jpg"
+            src={`${import.meta.env.BASE_URL}media/bg-geo.jpg`}
             alt=""
             className="h-full w-full object-cover opacity-55"
           />

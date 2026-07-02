@@ -66,8 +66,8 @@ export default function Film() {
         >
           <video
             ref={videoRef}
-            src="/media/film.mp4"
-            poster="/media/film-poster.jpg"
+            src={`${import.meta.env.BASE_URL}media/film.mp4`}
+            poster={`${import.meta.env.BASE_URL}media/film-poster.jpg`}
             muted
             loop
             playsInline

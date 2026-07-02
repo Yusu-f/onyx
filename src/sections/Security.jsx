@@ -29,7 +29,7 @@ export default function Security() {
       <div
         className="absolute inset-0 z-0 opacity-40"
         style={{
-          backgroundImage: 'url(/media/streaks.jpg)',
+          backgroundImage: `url(${import.meta.env.BASE_URL}media/streaks.jpg)`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           mixBlendMode: 'screen',
@@ -75,7 +75,7 @@ export default function Security() {
         <Reveal delay={0.15} className="relative">
           <div className="relative overflow-hidden border" style={{ borderColor: 'rgba(201,169,106,0.25)' }}>
             <img
-              src="/media/hero.jpg"
+              src={`${import.meta.env.BASE_URL}media/hero.jpg`}
               alt="The ONYX card under a single hard light"
               className="w-full object-cover"
             />
