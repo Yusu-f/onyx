@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #050505;
+  --color-ink-2: #0c0c0e;
+  --color-ink-3: #141416;
+  --color-line: rgba(201, 169, 106, 0.22);
+  --color-gold: #c9a96a;
+  --color-gold-bright: #e8c98d;
+  --color-bone: #ede8dd;
+  --color-ash: #8a857a;
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html {
+  background: #050505;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 169, 106, 0.35) #050505;
+}
+
+/* overflow-x: clip — NOT hidden; hidden turns body into a scroll container
+   and breaks position:sticky pinning (AETHER lesson). */
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #ede8dd;
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(201, 169, 106, 0.85);
+  color: #050505;
+}
+
+@media (pointer: fine) {
+  body.cursor-armed,
+  body.cursor-armed * {
+    cursor: none !important;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.hairline {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 169, 106, 0.45),
+    transparent
+  );
+  height: 1px;
+}
+
+.btn-gold {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--color-gold-bright);
+  border: 1px solid rgba(201, 169, 106, 0.45);
+  padding: 0.9rem 1.9rem;
+  background: linear-gradient(180deg, rgba(201, 169, 106, 0.08), rgba(201, 169, 106, 0.02));
+  transition:
+    background 0.45s ease,
+    color 0.45s ease,
+    border-color 0.45s ease;
+}
+.btn-gold:hover {
+  background: rgba(201, 169, 106, 0.92);
+  color: #0a0a0a;
+  border-color: rgba(232, 201, 141, 0.9);
+}
+
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.tilt-card .tilt-inner {
+  transform: translateZ(28px);
+}
+
+input.field {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: var(--color-bone);
+  background: rgba(237, 232, 221, 0.03);
+  border: 1px solid rgba(201, 169, 106, 0.3);
+  padding: 0.95rem 1.2rem;
+  outline: none;
+  transition: border-color 0.35s ease, background 0.35s ease;
+}
+input.field:focus {
+  border-color: rgba(232, 201, 141, 0.8);
+  background: rgba(237, 232, 221, 0.05);
+}
+input.field::placeholder {
+  color: rgba(138, 133, 122, 0.75);
+  letter-spacing: 0.18em;
+}
